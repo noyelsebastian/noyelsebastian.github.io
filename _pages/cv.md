@@ -88,6 +88,23 @@ redirect_from:
   margin-bottom: 4px;
 }
 
+/* ===== REFERENCES ===== */
+.ref-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.ref-card {
+  border: 1px solid var(--palette-box-border, #e1e4e8);
+  border-radius: 6px;
+  padding: 12px 14px;
+}
+
+.ref-card .details i {
+  margin-right: 5px;
+}
+
 </style>
 
 ---
@@ -169,7 +186,7 @@ redirect_from:
   <li><strong>2023</strong> — Best Youth Paper Award, IASSH International Conference</li>
   <li><strong>2023</strong> — Best Presentation Award, International Conference, DG Vaishnav College</li>
   <li><strong>2022</strong> — UGC Junior Research Fellowship (JRF)</li>
-  <li><strong>2017</strong> — Loyola Research Park Fellowship</li>
+   <li><strong>2017</strong> — Loyola Research Park Fellowship <em>(Research Grant of INR 10,000)</em></li>
 </ul>
 
 </div>
@@ -211,6 +228,8 @@ document.addEventListener("DOMContentLoaded", function () {
     [22.5763, 88.3639, "<b>IIM Calcutta</b><br>&bull; Amitava Bose Memorial Workshop (July 2025)"],
     [13.0827, 80.2707, "<b>Chennai</b><br>&bull; MIDS Doctoral Colloquium (Oct 2025)<br>&bull; DG Vaishnav College Conference (2023)"],
     [-37.9105, 145.1340, "<b>Monash Business School, Melbourne</b><br>&bull; AYEW Applied Economist Job Market Webinar, Monash Business School (Oct 2026, Online)"],
+    [50.7374, 7.0982, "<b>Bonn, Germany</b><br>&bull; GLO Annual Conference 2026, Job Market Session, Global Labor Organization (Dec 2026, Online) (upcoming)"],
+    [-32.0062, 115.8944, "<b>Curtin University, Perth</b><br>&bull; Australian Gender Economics Workshop (AGEW) 2027 (Feb 2027) (upcoming)"],
   ];
 
   conferences.forEach(function(conf) {
@@ -265,4 +284,35 @@ document.addEventListener("DOMContentLoaded", function () {
   </li>
 </ul>
 
+</div>
+
+---
+
+<div class="section">
+<div class="section-title">References</div>
+
+<div class="ref-grid">
+
+  <div class="ref-card">
+    <div class="title"><a href="https://sites.google.com/site/rbaruabhowmik/" target="_blank">Dr. Rashmi Barua</a></div>
+    <div class="subtitle">Associate Professor</div>
+    <div class="details">Indian Statistical Institute, Delhi</div>
+    <div class="details"><i class="fas fa-envelope"></i><a href="mailto:barua.bhowmik@gmail.com">barua.bhowmik@gmail.com</a></div>
+  </div>
+
+  <div class="ref-card">
+    <div class="title"><a href="https://sites.google.com/view/abhiroop/home" target="_blank">Prof. Abhiroop Mukhopadhyay</a></div>
+    <div class="subtitle">Professor</div>
+    <div class="details">Indian Statistical Institute, Delhi</div>
+    <div class="details"><i class="fas fa-envelope"></i><a href="mailto:abhiroopm@gmail.com">abhiroopm@gmail.com</a></div>
+  </div>
+
+  <div class="ref-card">
+    <div class="title"><a href="https://www.jnu.ac.in/content/sushama" target="_blank">Prof. Sushama Murty</a></div>
+    <div class="subtitle">Professor</div>
+    <div class="details">CSWE, Jawaharlal Nehru University, New Delhi</div>
+    <div class="details"><i class="fas fa-envelope"></i><a href="mailto:sushama.murty1@gmail.com">sushama.murty1@gmail.com</a></div>
+  </div>
+
+</div>
 </div>
