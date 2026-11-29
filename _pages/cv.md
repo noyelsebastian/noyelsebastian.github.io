@@ -310,7 +310,7 @@ document.addEventListener("DOMContentLoaded", function () {
   <div class="ref-card">
     <div class="title"><a href="https://www.jnu.ac.in/content/sushama" target="_blank">Prof. Sushama Murty</a></div>
     <div class="subtitle">Professor</div>
-    <div class="details">CSWE, Jawaharlal Nehru University, New Delhi</div>
+    <div class="details">Jawaharlal Nehru University, New Delhi</div>
     <div class="details"><i class="fas fa-envelope"></i><a href="mailto:sushama.murty1@gmail.com">sushama.murty1@gmail.com</a></div>
   </div>
 
